@@ -10,7 +10,7 @@
 #
 
 # https://access.redhat.com/containers/?tab=tags#/registry.access.redhat.com/ubi9/go-toolset
-FROM registry.access.redhat.com/ubi9/go-toolset:1.26.10-1794208260 AS builder
+FROM registry.access.redhat.com/ubi9/go-toolset:1797422709 AS builder
 ENV GOPATH=/go/
 USER root
 
